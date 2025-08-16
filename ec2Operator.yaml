@@ -1,0 +1,17 @@
+kind: ec2Operator
+apiVerson: compute.domain.com/v1
+metadata:
+  name: myinstance
+  namespace: default
+spec:
+  amiID: mydummyamiId
+  sshKey: my-keypair
+  type: t3-micro
+  storage: 
+    standard:
+      size: 10Gi
+    fast: 
+      size: 50Gi
+status:
+  phase: Running
+  publicIP: 1.2.3.4
